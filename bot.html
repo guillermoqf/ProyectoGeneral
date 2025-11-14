@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <title>Chat Bot</title>
+  <!-- Favicon-->
+  <link rel="icon" type="image/x-icon" href="img/falc.png" />
+  
+  <!-- -->
+  <link rel="stylesheet" href="bot/styles.css">
+  <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" style="background-color: #007FFF;">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top"><img src="img/falc.png" alt="..." /></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link text-primary" href="servicios.html">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="bot.html">ChatBot</a></li>
+                         <!--  <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>--> 
+                        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                        <!--<li class="nav-item"><a class="nav-link" href="#team">Equipo</a></li>-->
+                        <li class="nav-item"><a class="nav-link" href="test_conexion.php">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+    </nav>
+  <div style="width:100vw; height:100vh; position:fixed; top:0; left:0; z-index:-1; overflow:hidden;">
+    <img src="img2/fondochat.jpg" alt="Fondo" style="width:100vw; height:100vh; object-fit:cover;">
+  </div>
+ <div id="chatbot">
+  <div id="chat-window">
+    <div id="chat-header">
+      <h2>Asistente de Falkrick</h2>
+    </div>
+    <div id="chat-body">
+      <div class="message bot">Hola!! Puedo ayudarte en algo ?</div>
+    </div>
+    <div id="chat-footer">
+      <input type="text" id="user-input" placeholder="Escribe tu mensaje..." />
+      <button id="send-button">Enviar</button>
+    </div>
+  </div>
+  
+  <script src="bot/script.js"></script>
+  <!-- Bootstrap JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- JS-->
+        <script src="js/scripts.js"></script>
+
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+</body>
+</html>
